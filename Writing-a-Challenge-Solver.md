@@ -9,7 +9,7 @@ type ChallengeProvider interface {
 }
 ```
 
-This provides the means to solve a challenge. First you present a token to the ACME server in a way defined by the challenge type you're solving for, then you have the option to clean up after the challenge succeeds.
+This provides the means to solve a challenge. First you present a token to the ACME server in a way defined by the challenge type you're solving for, then you "clean up" after the challenge finishes.
 
 ## Writing a ChallengeProvider
 
