@@ -1,6 +1,6 @@
 lego can solve multiple ACME challenge types out of the box, but sometimes you have custom requirements. For example, you may want to write a solver for the dns challenge that works with a different DNS provider (lego already supports CloudFlare, AWS, DigitalOcean, and others). The dns challenge is advantageous when other challenge types are impossible. For example, the http challenge doesn't work well behind a load balancer or CDN and the tls-sni challenge breaks behind TLS termination. But even if using http or tls-sni challenges, you may have specific needs that lego does not consider by default.
 
-You can write something called a `ChallengeProvider` that implements this interface:
+You can write something called a `ChallengeProvider` that implements [this interface](https://godoc.org/github.com/xenolf/lego/acme#ChallengeProvider):
 
 ```go
 type ChallengeProvider interface {
